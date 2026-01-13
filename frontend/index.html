@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Authentication Practice</title>
+  </head>
+  <body
+    class="max-sm:px-6 py-12 flex flex-col gap-10 min-h-screen items-center justify-center bg-linear-to-br from-gray-200 to-cyan-100"
+  >
+    <h1
+      class="text-4xl text-center bg-linear-to-r from-blue-500 to-cyan-600 bg-clip-text text-transparent font-bold"
+    >
+      Authentication Practice
+    </h1>
+
+    <main class="flex max-sm:flex-col gap-5">
+        <div
+          class="min-h-100 bg-white/70 p-10 rounded-2xl flex flex-col gap-5 backdrop-blur-xl shadow-lg"
+        >
+          <h2 class="text-2xl font-semibold text-center">Sign Up</h2>
+          <div class="flex flex-col  gap-1">
+            <label for="email">Email</label>
+            <input type="email" id="s-email" placeholder="example@email.com" class="bg-gray-100 border-2 border-gray-300 rounded-md w-full p-2" />
+          </div>
+          <div class="flex flex-col  gap-1">
+            <label for="password">Password</label>
+            <input type="password" name="s-password" id="s-password" placeholder="Password" class="bg-gray-100 border-2 border-gray-300 rounded-md w-full p-2" />
+          </div>
+           <button id="signup" onclick="signup()" class="hover:cursor-pointer p-4 rounded-md text-white bg-linear-to-r from-blue-500 to-cyan-800">Sign Up</button>
+        </div>
+    
+        <div
+          class="min-h-100 bg-white/70 p-10 rounded-2xl flex flex-col gap-5 backdrop-blur-xl shadow-lg"
+        >
+          <h2 class="text-2xl font-semibold text-center">Login</h2>
+          <div class="flex flex-col  gap-1">
+            <label for="email">Email</label>
+            <input type="email" id="l-email" placeholder="example@email.com" class="bg-gray-100 border-2 border-gray-300 rounded-md w-full p-2" />
+          </div>
+          <div class="flex flex-col  gap-1">
+            <label for="password">Password</label>
+            <input type="password" name="l-password" id="l-password" placeholder="Password" class="bg-gray-100 border-2 border-gray-300 rounded-md w-full p-2" />
+          </div>
+           <button id="login" onclick="login()" class="hover:cursor-pointer p-4 rounded-md text-white bg-linear-to-r from-blue-500 to-cyan-800">Login</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
